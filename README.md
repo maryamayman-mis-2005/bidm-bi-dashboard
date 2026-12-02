@@ -9,7 +9,7 @@ Interactive Business Intelligence dashboard built with **Streamlit**, **Plotly**
 - **Region Scorecard & CSV Export:** Summarizes performance by region and provides one-click download of filtered records.
 
 ## Live Demo
-- **Streamlit App:** `https://<maryamayman-mis-2005>-bidm-bi-dashboard.streamlit.app`
+- **Streamlit App:** https://bidm-bi-dashboard-dyhsvz2nx8u7bwbgjoq2ms.streamlit.app/
 
 ## Run Locally
 ```bash
